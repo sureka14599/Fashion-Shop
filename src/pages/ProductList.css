@@ -1,0 +1,39 @@
+body {
+  background: linear-gradient(135deg, #fce1da, #fbf1e6);
+}
+
+.fashion-card {
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.fashion-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.price {
+  font-weight: bold;
+  color: #508b22;
+}
+
+.category-filter {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.fashion-card {
+  border-radius: 16px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.fashion-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.price {
+  font-weight: bold;
+  color: #ea5e52;
+}

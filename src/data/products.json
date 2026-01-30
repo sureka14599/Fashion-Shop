@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Men Casual Shirt",
+    "price": 1299,
+    "category": "Men",
+    "image": "https://img.freepik.com/premium-psd/stylish-shirt-men-isolated-transparent-background_1197524-1853.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Women Party Dress",
+    "price": 2499,
+    "category": "Women",
+    "image": "https://th.bing.com/th/id/R.5da5bd110161d0421c411d3ed23ca5fc?rik=B8AWhvsZmFUztw&riu=http%3a%2f%2ffashionbeautynews.com%2fwp-content%2fuploads%2f2015%2f01%2f2015-Dark-Blue-Color-One-Shoulder-Pleats-Long-Evening-Dresses-Floor-Length-Chiffon-A-line-Crystal-680x1024.jpg&ehk=dOrsvJVPY8Db4glujLU3Hm7ylQbZm4E3nePpH33QoE4%3d&risl=&pid=ImgRaw&r=0"
+  },
+  {
+    "id": 3,
+    "title": "Men Denim Jeans",
+    "price": 1799,
+    "category": "Men",
+    "image": "https://i.pinimg.com/originals/b2/59/0d/b2590d338a37fefcc4b143338c96ed14.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Women Handbag",
+    "price": 1999,
+    "category": "Accessories",
+    "image": "https://tse1.explicit.bing.net/th/id/OIP.za2l0WGKXbR4Qkj8phu2UwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 5,
+    "title": "Stylish Sunglasses",
+    "price": 899,
+    "category": "Accessories",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.xuHvG699yuTTns-IX3cFjAHaHZ?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 6,
+    "title": "Women Sneakers",
+    "price": 2199,
+    "category": "Women",
+    "image": "https://th.bing.com/th/id/OIP.Xpg5DUbYIQRXrrlueIstUwHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+  }
+]

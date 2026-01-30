@@ -1,0 +1,13 @@
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.cart-item:hover {
+  background: #928888;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
